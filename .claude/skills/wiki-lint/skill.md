@@ -10,7 +10,7 @@ Periodic health check for the wiki. Identifies issues and offers to fix them.
 
 ## Schema
 
-Read `wiki/CLAUDE.md` for page conventions and **source path configuration** before proceeding.
+Read `CLAUDE.md` for page conventions and **source path configuration** before proceeding.
 
 ## Checks
 
@@ -38,7 +38,7 @@ Check every page for:
 - Empty tags
 
 ### 7. Coverage Gaps
-Read the **Config** section in `wiki/CLAUDE.md` for source paths. Check those locations for documents that have no corresponding source summary page in `wiki/sources/`.
+Read the **Config** section in `CLAUDE.md` for source paths. Check those locations for documents that have no corresponding source summary page in `sources/`.
 
 ## Report
 
@@ -74,7 +74,7 @@ Present findings as a structured report:
 After presenting the report, offer to fix issues:
 - Create missing pages (with stub content to be enriched on next ingest)
 - Fix broken links (remove or create target page)
-- Update stale source summaries (re-ingest)
+- Update stale source summaries (suggest running `/wiki-ingest <source-path>` to trigger re-ingest)
 - Fix frontmatter issues
 - Add links to orphan pages
 
