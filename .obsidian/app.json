@@ -1,0 +1,7 @@
+{
+  "useMarkdownLinks": false,
+  "showBacklinks": true,
+  "defaultViewMode": "preview",
+  "strictLineBreaks": true,
+  "userIgnoreFilters": [".claude/", "docs/", "inbox/processed/", "node_modules/"]
+}
